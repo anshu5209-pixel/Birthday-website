@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday 💖</title>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      background: #111;
+      color: #fff;
+      transition: background 0.5s;
+    }
+    header {
+      font-size: 2.5rem;
+      padding: 20px;
+      color: #ff69b4;
+    }
+    .cake {
+      font-size: 5rem;
+      cursor: pointer;
+    }
+    .btns button {
+      margin: 10px;
+      padding: 10px 20px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btns button:hover {
+      transform: scale(1.1);
+    }
+    #secret {
+      margin-top: 20px;
+      font-size: 1.5rem;
+      display: none;
+      color: gold;
+    }
+    .lights-on {
+      background: #ffe6f2;
+      color: #111;
+    }
+  </style>
+</head>
+<body>
+  <header>🎉 Happy Birthday, My Special One! 🎉</header>
+
+  <div class="cake" onclick="cutCake()">🎂</div>
+  <p id="cakeText">Click the cake to cut it!</p>
+
+  <div class="btns">
+    <button onclick="decorate()">🎈 Decorate</button>
+    <button onclick="toggleLights()">💡 Turn On/Off Lights</button>
+    <button onclick="revealMessage()">💌 Secret Message</button>
+  </div>
+
+  <p id="secret">You make my world brighter ✨💖 Happy Birthday! 🎂🎁</p>
+
+  <script>
+    function cutCake(){
+      const cake = document.querySelector('.cake');
+      cake.textContent = "🍰";
+      document.getElementById('cakeText').innerText = "Yummy! The cake is cut!";
+    }
+
+    function decorate(){
+      confetti({
+        particleCount: 200,
+        spread: 100,
+        origin: { y:
